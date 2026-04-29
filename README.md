@@ -1,6 +1,5 @@
-Copy
 <p align="center">
-  <img src="./cats/kitty.png" alt="Cute Kitty"/>
+  <img src="cats/kitty.png" alt="Cute Kitty" style="display: block; margin-left: auto; margin-right: auto; max-width: 50%; height: auto;"/>
 </p>
 
 # cat
